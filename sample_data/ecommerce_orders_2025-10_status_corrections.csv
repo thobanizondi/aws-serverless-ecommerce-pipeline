@@ -1,0 +1,13 @@
+order_id,customer_id,order_date,city,product_category,quantity,unit_price,total_amount,payment_method,order_status
+ORD000226,CUST18556,2025-10-03,Johannesburg,Home & Garden,3,1055.54,3166.62,Cash on Delivery,Delivered
+ORD000176,CUST75566,2025-10-03,Johannesburg,Groceries,1,838.98,838.98,EFT,Delivered
+ORD000112,CUST50121,2025-10-05,Durban,Books,3,2284.79,6854.37,SnapScan,Delivered
+ORD000294,CUST30450,2025-10-03,Port Elizabeth,Groceries,2,2274.95,4549.9,EFT,Delivered
+ORD000167,CUST68205,2025-10-02,Pretoria,Toys & Games,2,1017.98,2035.96,SnapScan,Delivered
+ORD000047,CUST72270,2025-10-04,Durban,Toys & Games,1,1092.44,1092.44,SnapScan,Delivered
+ORD000314,CUST78858,2025-10-03,Pretoria,Beauty,3,2073.49,6220.47,EFT,Delivered
+ORD000094,CUST57129,2025-10-06,Polokwane,Sports & Outdoors,2,483.84,967.68,SnapScan,Delivered
+ORD000373,CUST81219,2025-10-03,Johannesburg,Beauty,2,218.9,437.8,SnapScan,Delivered
+ORD000369,CUST24297,2025-10-03,Polokwane,Toys & Games,5,658.99,3294.95,SnapScan,Delivered
+ORD000266,CUST55394,2025-10-06,Johannesburg,Home & Garden,5,159.05,795.25,EFT,Delivered
+ORD000170,CUST79247,2025-10-01,East London,Sports & Outdoors,2,1247.54,2495.08,Cash on Delivery,Delivered

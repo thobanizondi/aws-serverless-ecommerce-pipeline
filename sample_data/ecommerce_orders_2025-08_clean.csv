@@ -1,0 +1,301 @@
+order_id,customer_id,order_date,city,product_category,quantity,unit_price,total_amount,payment_method,order_status
+ORD000401,CUST89778,2025-08-02,Durban,Fashion,3,991.85,2975.55,Credit Card,Delivered
+ORD000402,CUST44349,2025-08-12,Durban,Electronics,5,2261.46,11307.3,Credit Card,Cancelled
+ORD000403,CUST65869,2025-08-21,Cape Town,Toys & Games,3,1992.94,5978.82,EFT,Cancelled
+ORD000404,CUST28499,2025-08-22,Cape Town,Books,3,1861.84,5585.52,Cash on Delivery,Cancelled
+ORD000405,CUST42139,2025-08-12,East London,Toys & Games,1,1775.34,1775.34,SnapScan,Cancelled
+ORD000406,CUST73106,2025-08-17,Bloemfontein,Sports & Outdoors,2,2491.74,4983.48,EFT,Delivered
+ORD000407,CUST10947,2025-08-29,Polokwane,Beauty,4,1020.37,4081.48,SnapScan,Cancelled
+ORD000408,CUST86912,2025-08-03,Durban,Books,6,805.81,4834.86,Cash on Delivery,Shipped
+ORD000409,CUST54625,2025-08-03,Pretoria,Home & Garden,5,487.91,2439.55,Cash on Delivery,Delivered
+ORD000410,CUST71324,2025-08-12,East London,Home & Garden,4,832.17,3328.68,EFT,Delivered
+ORD000411,CUST43756,2025-08-18,Johannesburg,Fashion,6,706.72,4240.32,Credit Card,Delivered
+ORD000412,CUST62372,2025-08-15,Pretoria,Books,5,1637.82,8189.1,EFT,Delivered
+ORD000413,CUST17444,2025-08-31,Durban,Electronics,1,229.93,229.93,Cash on Delivery,Delivered
+ORD000414,CUST27913,2025-08-01,Pretoria,Books,5,1624.08,8120.4,Credit Card,Shipped
+ORD000415,CUST13614,2025-08-07,Bloemfontein,Toys & Games,6,116.35,698.1,Zapper,Delivered
+ORD000416,CUST98993,2025-08-26,Bloemfontein,Fashion,1,2165.09,2165.09,Credit Card,Delivered
+ORD000417,CUST90319,2025-08-11,Polokwane,Beauty,3,2353.58,7060.74,Credit Card,Delivered
+ORD000418,CUST51535,2025-08-19,Bloemfontein,Electronics,4,1554.21,6216.84,SnapScan,Delivered
+ORD000419,CUST12438,2025-08-05,Pretoria,Fashion,5,1929.6,9648.0,Credit Card,Delivered
+ORD000420,CUST57412,2025-08-14,Bloemfontein,Fashion,6,2454.4,14726.4,Cash on Delivery,Delivered
+ORD000421,CUST91091,2025-08-09,Polokwane,Electronics,6,807.66,4845.96,Cash on Delivery,Returned
+ORD000422,CUST69396,2025-08-18,Port Elizabeth,Toys & Games,5,1347.59,6737.95,SnapScan,Delivered
+ORD000423,CUST11184,2025-08-18,Polokwane,Home & Garden,6,2032.52,12195.12,SnapScan,Delivered
+ORD000424,CUST92431,2025-08-08,East London,Home & Garden,1,1580.33,1580.33,Credit Card,Delivered
+ORD000425,CUST75778,2025-08-07,Durban,Books,5,945.73,4728.65,EFT,Cancelled
+ORD000426,CUST31244,2025-08-17,Johannesburg,Toys & Games,6,644.32,3865.92,Zapper,Delivered
+ORD000427,CUST55118,2025-08-29,East London,Groceries,2,843.38,1686.76,Credit Card,Delivered
+ORD000428,CUST12023,2025-08-03,East London,Toys & Games,1,608.88,608.88,Zapper,Delivered
+ORD000429,CUST59226,2025-08-31,Pretoria,Electronics,3,100.86,302.58,Zapper,Delivered
+ORD000430,CUST56439,2025-08-07,Bloemfontein,Beauty,6,732.76,4396.56,Zapper,Delivered
+ORD000431,CUST84648,2025-08-26,Durban,Groceries,3,2387.94,7163.82,EFT,Processing
+ORD000432,CUST47036,2025-08-03,Bloemfontein,Electronics,4,2186.64,8746.56,EFT,Delivered
+ORD000433,CUST99492,2025-08-20,Polokwane,Sports & Outdoors,5,177.7,888.5,EFT,Cancelled
+ORD000434,CUST57233,2025-08-02,Polokwane,Fashion,4,2166.71,8666.84,SnapScan,Shipped
+ORD000435,CUST24622,2025-08-05,Johannesburg,Fashion,3,419.46,1258.38,SnapScan,Delivered
+ORD000436,CUST32117,2025-08-15,East London,Home & Garden,4,881.86,3527.44,Zapper,Cancelled
+ORD000437,CUST14314,2025-08-19,Pretoria,Sports & Outdoors,6,1739.16,10434.96,Credit Card,Delivered
+ORD000438,CUST88011,2025-08-08,East London,Home & Garden,6,98.83,592.98,SnapScan,Delivered
+ORD000439,CUST24463,2025-08-04,Polokwane,Fashion,5,1099.75,5498.75,EFT,Delivered
+ORD000440,CUST80836,2025-08-05,Cape Town,Toys & Games,4,2395.23,9580.92,Credit Card,Delivered
+ORD000441,CUST38198,2025-08-28,Pretoria,Home & Garden,3,1773.77,5321.31,Credit Card,Delivered
+ORD000442,CUST19033,2025-08-31,Johannesburg,Sports & Outdoors,5,167.24,836.2,Cash on Delivery,Returned
+ORD000443,CUST45023,2025-08-01,Bloemfontein,Electronics,6,1161.65,6969.9,SnapScan,Delivered
+ORD000444,CUST63788,2025-08-28,Port Elizabeth,Beauty,4,829.74,3318.96,Zapper,Delivered
+ORD000445,CUST29822,2025-08-13,East London,Beauty,2,2250.33,4500.66,Credit Card,Delivered
+ORD000446,CUST75673,2025-08-30,Port Elizabeth,Beauty,2,2072.6,4145.2,Credit Card,Delivered
+ORD000447,CUST91373,2025-08-26,Johannesburg,Electronics,4,1750.75,7003.0,SnapScan,Shipped
+ORD000448,CUST67989,2025-08-18,Bloemfontein,Groceries,5,52.27,261.35,Zapper,Delivered
+ORD000449,CUST87633,2025-08-18,East London,Sports & Outdoors,6,1988.85,11933.1,Zapper,Delivered
+ORD000450,CUST18404,2025-08-13,Port Elizabeth,Toys & Games,1,1590.8,1590.8,Cash on Delivery,Shipped
+ORD000451,CUST90283,2025-08-25,Port Elizabeth,Books,4,2151.37,8605.48,SnapScan,Delivered
+ORD000452,CUST72471,2025-08-19,Pretoria,Fashion,1,2321.95,2321.95,Cash on Delivery,Delivered
+ORD000453,CUST36848,2025-08-17,Durban,Toys & Games,2,1700.51,3401.02,EFT,Processing
+ORD000454,CUST70332,2025-08-06,Johannesburg,Toys & Games,4,936.31,3745.24,Zapper,Delivered
+ORD000455,CUST30164,2025-08-23,Port Elizabeth,Beauty,1,943.69,943.69,Cash on Delivery,Delivered
+ORD000456,CUST69350,2025-08-22,Cape Town,Books,4,761.72,3046.88,Zapper,Shipped
+ORD000457,CUST68892,2025-08-21,Polokwane,Fashion,5,417.2,2086.0,EFT,Delivered
+ORD000458,CUST78248,2025-08-22,Pretoria,Toys & Games,5,883.22,4416.1,Zapper,Delivered
+ORD000459,CUST82902,2025-08-07,Johannesburg,Books,1,1496.94,1496.94,SnapScan,Shipped
+ORD000460,CUST45991,2025-08-30,Bloemfontein,Books,2,700.23,1400.46,Zapper,Delivered
+ORD000461,CUST93380,2025-08-16,Cape Town,Sports & Outdoors,2,1086.7,2173.4,SnapScan,Shipped
+ORD000462,CUST58708,2025-08-30,Johannesburg,Groceries,4,949.57,3798.28,SnapScan,Returned
+ORD000463,CUST66487,2025-08-21,Port Elizabeth,Toys & Games,2,994.12,1988.24,Cash on Delivery,Delivered
+ORD000464,CUST91075,2025-08-07,Bloemfontein,Home & Garden,6,547.66,3285.96,Credit Card,Delivered
+ORD000465,CUST68394,2025-08-13,East London,Beauty,4,2342.57,9370.28,Credit Card,Delivered
+ORD000466,CUST83857,2025-08-15,Polokwane,Beauty,4,2487.57,9950.28,EFT,Cancelled
+ORD000467,CUST67650,2025-08-13,Polokwane,Fashion,5,1894.35,9471.75,Credit Card,Shipped
+ORD000468,CUST36246,2025-08-13,Johannesburg,Books,5,858.86,4294.3,Zapper,Processing
+ORD000469,CUST25482,2025-08-03,Pretoria,Home & Garden,5,2052.82,10264.1,Credit Card,Delivered
+ORD000470,CUST38263,2025-08-19,Polokwane,Electronics,6,539.59,3237.54,SnapScan,Delivered
+ORD000471,CUST17179,2025-08-18,East London,Fashion,4,2051.27,8205.08,EFT,Delivered
+ORD000472,CUST34936,2025-08-17,Johannesburg,Fashion,5,722.93,3614.65,SnapScan,Delivered
+ORD000473,CUST60295,2025-08-09,Port Elizabeth,Beauty,5,2220.19,11100.95,Credit Card,Delivered
+ORD000474,CUST42574,2025-08-28,East London,Beauty,5,679.85,3399.25,EFT,Delivered
+ORD000475,CUST37198,2025-08-18,Bloemfontein,Groceries,6,1248.01,7488.06,Cash on Delivery,Delivered
+ORD000476,CUST54794,2025-08-07,Polokwane,Electronics,6,819.94,4919.64,Cash on Delivery,Delivered
+ORD000477,CUST84046,2025-08-27,Bloemfontein,Electronics,3,588.24,1764.72,Zapper,Delivered
+ORD000478,CUST37441,2025-08-26,Polokwane,Beauty,6,1139.95,6839.7,EFT,Delivered
+ORD000479,CUST66848,2025-08-28,Cape Town,Electronics,2,2163.43,4326.86,Credit Card,Processing
+ORD000480,CUST75162,2025-08-06,Johannesburg,Fashion,4,590.96,2363.84,SnapScan,Processing
+ORD000481,CUST80051,2025-08-27,Durban,Fashion,6,556.91,3341.46,Credit Card,Delivered
+ORD000482,CUST36427,2025-08-26,Cape Town,Electronics,4,598.22,2392.88,SnapScan,Shipped
+ORD000483,CUST67987,2025-08-22,East London,Fashion,1,2313.44,2313.44,EFT,Delivered
+ORD000484,CUST68499,2025-08-10,Pretoria,Toys & Games,6,1423.4,8540.4,EFT,Delivered
+ORD000485,CUST43821,2025-08-11,Pretoria,Fashion,6,2451.23,14707.38,Zapper,Returned
+ORD000486,CUST52941,2025-08-13,Durban,Books,2,1654.32,3308.64,Credit Card,Delivered
+ORD000487,CUST29519,2025-08-24,Durban,Beauty,3,1713.31,5139.93,Credit Card,Delivered
+ORD000488,CUST56113,2025-08-04,Pretoria,Home & Garden,3,1250.28,3750.84,Credit Card,Processing
+ORD000489,CUST75083,2025-08-29,Cape Town,Sports & Outdoors,4,735.99,2943.96,SnapScan,Shipped
+ORD000490,CUST80872,2025-08-25,Cape Town,Sports & Outdoors,2,1202.61,2405.22,EFT,Shipped
+ORD000491,CUST49303,2025-08-02,Cape Town,Electronics,3,526.21,1578.63,EFT,Shipped
+ORD000492,CUST16560,2025-08-06,Bloemfontein,Toys & Games,4,1228.54,4914.16,SnapScan,Shipped
+ORD000493,CUST33443,2025-08-04,Port Elizabeth,Home & Garden,6,1419.97,8519.82,Credit Card,Shipped
+ORD000494,CUST24804,2025-08-26,Durban,Beauty,4,137.94,551.76,Credit Card,Delivered
+ORD000495,CUST22743,2025-08-14,Durban,Beauty,5,2101.11,10505.55,Credit Card,Delivered
+ORD000496,CUST96919,2025-08-24,Durban,Toys & Games,2,1673.72,3347.44,Credit Card,Delivered
+ORD000497,CUST94510,2025-08-28,Polokwane,Books,2,690.13,1380.26,Credit Card,Cancelled
+ORD000498,CUST25344,2025-08-05,Polokwane,Books,5,1375.55,6877.75,SnapScan,Delivered
+ORD000499,CUST31499,2025-08-19,Johannesburg,Books,3,2376.01,7128.03,SnapScan,Delivered
+ORD000500,CUST36667,2025-08-05,Pretoria,Sports & Outdoors,1,87.01,87.01,Credit Card,Delivered
+ORD000501,CUST84764,2025-08-07,Pretoria,Home & Garden,2,426.45,852.9,SnapScan,Returned
+ORD000502,CUST65574,2025-08-13,Cape Town,Books,5,2231.73,11158.65,Credit Card,Shipped
+ORD000503,CUST38524,2025-08-08,Pretoria,Electronics,2,228.97,457.94,SnapScan,Returned
+ORD000504,CUST15403,2025-08-07,Durban,Books,3,255.8,767.4,Zapper,Shipped
+ORD000505,CUST33960,2025-08-01,Bloemfontein,Beauty,4,128.98,515.92,EFT,Delivered
+ORD000506,CUST77030,2025-08-22,Durban,Fashion,3,1936.92,5810.76,EFT,Delivered
+ORD000507,CUST38789,2025-08-22,Bloemfontein,Home & Garden,1,1989.38,1989.38,Zapper,Delivered
+ORD000508,CUST78885,2025-08-25,Bloemfontein,Home & Garden,5,1609.14,8045.7,EFT,Cancelled
+ORD000509,CUST16596,2025-08-28,Bloemfontein,Beauty,1,1644.81,1644.81,SnapScan,Shipped
+ORD000510,CUST74560,2025-08-22,Polokwane,Fashion,3,2079.64,6238.92,SnapScan,Cancelled
+ORD000511,CUST71099,2025-08-27,Durban,Beauty,4,2071.67,8286.68,Cash on Delivery,Delivered
+ORD000512,CUST87803,2025-08-18,Cape Town,Home & Garden,3,1889.24,5667.72,EFT,Delivered
+ORD000513,CUST87021,2025-08-15,Pretoria,Groceries,5,2274.88,11374.4,Credit Card,Delivered
+ORD000514,CUST61749,2025-08-26,Bloemfontein,Beauty,4,2372.88,9491.52,EFT,Shipped
+ORD000515,CUST54510,2025-08-22,East London,Books,1,786.14,786.14,Cash on Delivery,Delivered
+ORD000516,CUST24496,2025-08-29,Polokwane,Beauty,4,1531.65,6126.6,Zapper,Delivered
+ORD000517,CUST81487,2025-08-07,Cape Town,Toys & Games,4,2119.11,8476.44,Cash on Delivery,Delivered
+ORD000518,CUST54017,2025-08-03,Port Elizabeth,Fashion,6,2229.4,13376.4,Zapper,Shipped
+ORD000519,CUST41684,2025-08-04,Pretoria,Electronics,4,2066.18,8264.72,EFT,Delivered
+ORD000520,CUST53602,2025-08-31,Durban,Toys & Games,2,599.28,1198.56,Cash on Delivery,Cancelled
+ORD000521,CUST61688,2025-08-10,Polokwane,Toys & Games,5,1987.31,9936.55,Cash on Delivery,Delivered
+ORD000522,CUST31261,2025-08-13,Johannesburg,Electronics,2,304.16,608.32,EFT,Delivered
+ORD000523,CUST96133,2025-08-09,Bloemfontein,Home & Garden,5,1849.69,9248.45,Cash on Delivery,Shipped
+ORD000524,CUST27699,2025-08-30,Port Elizabeth,Beauty,1,1309.96,1309.96,SnapScan,Delivered
+ORD000525,CUST48775,2025-08-12,Port Elizabeth,Beauty,5,2031.25,10156.25,Credit Card,Cancelled
+ORD000526,CUST75289,2025-08-16,Bloemfontein,Electronics,1,2194.27,2194.27,Credit Card,Shipped
+ORD000527,CUST68685,2025-08-10,Durban,Groceries,1,2373.15,2373.15,Zapper,Delivered
+ORD000528,CUST45580,2025-08-05,Pretoria,Electronics,4,475.27,1901.08,Cash on Delivery,Shipped
+ORD000529,CUST46814,2025-08-21,Pretoria,Books,5,113.21,566.05,Cash on Delivery,Returned
+ORD000530,CUST95039,2025-08-03,East London,Groceries,6,932.58,5595.48,SnapScan,Delivered
+ORD000531,CUST85387,2025-08-16,Johannesburg,Toys & Games,2,541.91,1083.82,Credit Card,Delivered
+ORD000532,CUST78224,2025-08-06,Port Elizabeth,Electronics,5,779.19,3895.95,Zapper,Processing
+ORD000533,CUST57200,2025-08-31,Durban,Books,3,2233.53,6700.59,Zapper,Delivered
+ORD000534,CUST52060,2025-08-30,Polokwane,Beauty,1,1719.8,1719.8,SnapScan,Delivered
+ORD000535,CUST60530,2025-08-26,Polokwane,Books,1,549.73,549.73,Cash on Delivery,Delivered
+ORD000536,CUST63510,2025-08-21,Durban,Toys & Games,1,422.56,422.56,Cash on Delivery,Delivered
+ORD000537,CUST83235,2025-08-28,East London,Home & Garden,3,1009.51,3028.53,Zapper,Delivered
+ORD000538,CUST47797,2025-08-28,Cape Town,Books,4,1939.83,7759.32,Credit Card,Delivered
+ORD000539,CUST84248,2025-08-10,Bloemfontein,Toys & Games,3,2452.18,7356.54,Credit Card,Cancelled
+ORD000540,CUST22635,2025-08-25,East London,Home & Garden,3,456.5,1369.5,EFT,Returned
+ORD000541,CUST93087,2025-08-24,Cape Town,Beauty,4,2111.95,8447.8,SnapScan,Delivered
+ORD000542,CUST75511,2025-08-26,Bloemfontein,Toys & Games,2,1794.79,3589.58,EFT,Delivered
+ORD000543,CUST78313,2025-08-14,Port Elizabeth,Fashion,2,879.88,1759.76,Credit Card,Cancelled
+ORD000544,CUST18754,2025-08-17,Johannesburg,Sports & Outdoors,5,1109.75,5548.75,EFT,Shipped
+ORD000545,CUST45889,2025-08-26,Durban,Fashion,2,1695.29,3390.58,EFT,Delivered
+ORD000546,CUST47041,2025-08-29,Johannesburg,Beauty,3,371.62,1114.86,Zapper,Shipped
+ORD000547,CUST46054,2025-08-23,Cape Town,Books,5,572.04,2860.2,EFT,Delivered
+ORD000548,CUST57152,2025-08-22,Cape Town,Toys & Games,1,1763.61,1763.61,Credit Card,Delivered
+ORD000549,CUST52617,2025-08-07,Johannesburg,Groceries,6,1921.76,11530.56,Zapper,Delivered
+ORD000550,CUST17746,2025-08-15,Johannesburg,Electronics,5,2077.1,10385.5,Credit Card,Delivered
+ORD000551,CUST48554,2025-08-21,Bloemfontein,Toys & Games,5,1442.7,7213.5,EFT,Shipped
+ORD000552,CUST37391,2025-08-10,Johannesburg,Sports & Outdoors,2,119.5,239.0,Cash on Delivery,Delivered
+ORD000553,CUST59074,2025-08-03,Port Elizabeth,Home & Garden,5,325.32,1626.6,Zapper,Delivered
+ORD000554,CUST87169,2025-08-14,Pretoria,Electronics,3,2405.27,7215.81,SnapScan,Shipped
+ORD000555,CUST42997,2025-08-03,Polokwane,Fashion,4,1162.21,4648.84,Cash on Delivery,Delivered
+ORD000556,CUST54784,2025-08-20,Pretoria,Home & Garden,4,455.63,1822.52,EFT,Delivered
+ORD000557,CUST77660,2025-08-01,Polokwane,Sports & Outdoors,6,1870.5,11223.0,SnapScan,Delivered
+ORD000558,CUST48827,2025-08-24,Johannesburg,Electronics,1,917.06,917.06,Zapper,Delivered
+ORD000559,CUST94092,2025-08-24,Port Elizabeth,Toys & Games,6,450.93,2705.58,SnapScan,Returned
+ORD000560,CUST50074,2025-08-04,Johannesburg,Fashion,6,920.38,5522.28,Credit Card,Processing
+ORD000561,CUST69645,2025-08-25,Cape Town,Toys & Games,1,2152.4,2152.4,SnapScan,Processing
+ORD000562,CUST71769,2025-08-16,Cape Town,Toys & Games,3,1216.78,3650.34,EFT,Processing
+ORD000563,CUST79245,2025-08-19,Port Elizabeth,Beauty,2,916.84,1833.68,Credit Card,Returned
+ORD000564,CUST35308,2025-08-23,Port Elizabeth,Beauty,6,1828.03,10968.18,EFT,Processing
+ORD000565,CUST67236,2025-08-05,Durban,Electronics,1,574.36,574.36,Cash on Delivery,Delivered
+ORD000566,CUST13618,2025-08-01,Cape Town,Groceries,1,549.69,549.69,Cash on Delivery,Delivered
+ORD000567,CUST19303,2025-08-28,Bloemfontein,Toys & Games,5,1420.97,7104.85,Zapper,Delivered
+ORD000568,CUST93816,2025-08-29,Pretoria,Electronics,2,550.88,1101.76,SnapScan,Delivered
+ORD000569,CUST23633,2025-08-04,Durban,Sports & Outdoors,4,1168.19,4672.76,Cash on Delivery,Cancelled
+ORD000570,CUST99832,2025-08-23,Polokwane,Home & Garden,5,1824.96,9124.8,Credit Card,Cancelled
+ORD000571,CUST32147,2025-08-13,Pretoria,Groceries,6,2207.52,13245.12,Cash on Delivery,Delivered
+ORD000572,CUST75270,2025-08-20,East London,Home & Garden,6,634.56,3807.36,EFT,Delivered
+ORD000573,CUST84197,2025-08-26,Pretoria,Electronics,2,279.79,559.58,EFT,Processing
+ORD000574,CUST14989,2025-08-15,Johannesburg,Beauty,2,2355.85,4711.7,EFT,Processing
+ORD000575,CUST15796,2025-08-30,East London,Books,1,425.85,425.85,Credit Card,Delivered
+ORD000576,CUST23607,2025-08-25,Cape Town,Fashion,2,2027.3,4054.6,EFT,Shipped
+ORD000577,CUST52372,2025-08-04,East London,Electronics,1,2135.96,2135.96,Cash on Delivery,Shipped
+ORD000578,CUST21222,2025-08-17,Cape Town,Electronics,6,1386.39,8318.34,SnapScan,Delivered
+ORD000579,CUST97910,2025-08-01,Pretoria,Electronics,2,2082.66,4165.32,Zapper,Delivered
+ORD000580,CUST95204,2025-08-24,Pretoria,Beauty,1,1551.06,1551.06,Credit Card,Delivered
+ORD000581,CUST56206,2025-08-22,Cape Town,Home & Garden,6,635.37,3812.22,Credit Card,Delivered
+ORD000582,CUST45913,2025-08-10,Port Elizabeth,Books,2,1260.62,2521.24,Cash on Delivery,Returned
+ORD000583,CUST35169,2025-08-01,Cape Town,Home & Garden,1,328.48,328.48,Cash on Delivery,Delivered
+ORD000584,CUST60511,2025-08-15,East London,Sports & Outdoors,6,1892.42,11354.52,Credit Card,Cancelled
+ORD000585,CUST17720,2025-08-23,Johannesburg,Fashion,4,2012.75,8051.0,Credit Card,Delivered
+ORD000586,CUST48452,2025-08-15,Port Elizabeth,Fashion,3,1979.82,5939.46,SnapScan,Delivered
+ORD000587,CUST60107,2025-08-04,Durban,Groceries,2,2453.13,4906.26,Zapper,Processing
+ORD000588,CUST52724,2025-08-09,Pretoria,Electronics,4,1367.7,5470.8,SnapScan,Delivered
+ORD000589,CUST56765,2025-08-30,Bloemfontein,Electronics,2,2230.04,4460.08,Credit Card,Delivered
+ORD000590,CUST23743,2025-08-02,Bloemfontein,Beauty,6,875.53,5253.18,Credit Card,Delivered
+ORD000591,CUST70035,2025-08-06,Pretoria,Electronics,6,1675.54,10053.24,EFT,Returned
+ORD000592,CUST63412,2025-08-30,Cape Town,Sports & Outdoors,2,754.09,1508.18,Credit Card,Shipped
+ORD000593,CUST66542,2025-08-23,Cape Town,Fashion,5,1123.07,5615.35,EFT,Shipped
+ORD000594,CUST47264,2025-08-25,East London,Sports & Outdoors,3,679.96,2039.88,Credit Card,Delivered
+ORD000595,CUST37422,2025-08-21,Port Elizabeth,Fashion,6,220.04,1320.24,Credit Card,Shipped
+ORD000596,CUST49832,2025-08-03,Cape Town,Home & Garden,5,85.61,428.05,SnapScan,Delivered
+ORD000597,CUST83046,2025-08-04,Polokwane,Books,4,485.82,1943.28,Credit Card,Delivered
+ORD000598,CUST61744,2025-08-14,Durban,Groceries,6,2201.25,13207.5,Zapper,Delivered
+ORD000599,CUST37007,2025-08-01,East London,Sports & Outdoors,1,2144.77,2144.77,SnapScan,Shipped
+ORD000600,CUST46392,2025-08-20,Johannesburg,Sports & Outdoors,1,2266.96,2266.96,EFT,Processing
+ORD000601,CUST96724,2025-08-19,Port Elizabeth,Books,2,161.85,323.7,Zapper,Delivered
+ORD000602,CUST17502,2025-08-13,Port Elizabeth,Home & Garden,5,1479.97,7399.85,Credit Card,Delivered
+ORD000603,CUST11942,2025-08-09,Durban,Toys & Games,3,1378.33,4134.99,EFT,Delivered
+ORD000604,CUST42983,2025-08-12,Bloemfontein,Fashion,5,1674.79,8373.95,EFT,Cancelled
+ORD000605,CUST31734,2025-08-10,East London,Electronics,2,1639.09,3278.18,EFT,Processing
+ORD000606,CUST57887,2025-08-08,Polokwane,Books,1,173.89,173.89,Zapper,Processing
+ORD000607,CUST40777,2025-08-10,Johannesburg,Groceries,4,1244.19,4976.76,Credit Card,Delivered
+ORD000608,CUST74507,2025-08-03,East London,Home & Garden,4,1224.82,4899.28,EFT,Cancelled
+ORD000609,CUST65814,2025-08-15,Johannesburg,Home & Garden,2,216.36,432.72,SnapScan,Delivered
+ORD000610,CUST41336,2025-08-30,Bloemfontein,Electronics,1,1297.81,1297.81,Zapper,Shipped
+ORD000611,CUST83776,2025-08-20,East London,Home & Garden,1,2362.04,2362.04,Cash on Delivery,Delivered
+ORD000612,CUST78359,2025-08-06,Bloemfontein,Sports & Outdoors,1,253.54,253.54,SnapScan,Delivered
+ORD000613,CUST70415,2025-08-26,Durban,Home & Garden,4,1595.93,6383.72,Credit Card,Delivered
+ORD000614,CUST96892,2025-08-26,Bloemfontein,Home & Garden,1,1773.5,1773.5,Zapper,Delivered
+ORD000615,CUST33589,2025-08-17,Johannesburg,Electronics,6,1202.23,7213.38,Credit Card,Delivered
+ORD000616,CUST40682,2025-08-25,Polokwane,Fashion,6,942.99,5657.94,Zapper,Processing
+ORD000617,CUST52206,2025-08-24,Johannesburg,Toys & Games,6,2261.65,13569.9,EFT,Shipped
+ORD000618,CUST12051,2025-08-20,Polokwane,Home & Garden,4,581.56,2326.24,Credit Card,Delivered
+ORD000619,CUST28413,2025-08-27,Pretoria,Books,6,819.35,4916.1,EFT,Returned
+ORD000620,CUST62689,2025-08-01,Durban,Electronics,3,2373.56,7120.68,EFT,Delivered
+ORD000621,CUST58983,2025-08-17,Polokwane,Sports & Outdoors,5,2269.71,11348.55,EFT,Processing
+ORD000622,CUST36464,2025-08-10,Polokwane,Books,2,2438.58,4877.16,SnapScan,Delivered
+ORD000623,CUST33266,2025-08-11,East London,Electronics,5,966.16,4830.8,EFT,Delivered
+ORD000624,CUST10020,2025-08-05,Port Elizabeth,Groceries,4,1426.58,5706.32,Zapper,Delivered
+ORD000625,CUST41514,2025-08-18,Cape Town,Books,4,415.41,1661.64,EFT,Returned
+ORD000626,CUST27729,2025-08-19,Bloemfontein,Electronics,2,624.05,1248.1,EFT,Delivered
+ORD000627,CUST69299,2025-08-26,East London,Books,5,1671.17,8355.85,EFT,Returned
+ORD000628,CUST45249,2025-08-31,East London,Home & Garden,1,1117.16,1117.16,Credit Card,Returned
+ORD000629,CUST47963,2025-08-03,Port Elizabeth,Fashion,2,1079.2,2158.4,Cash on Delivery,Delivered
+ORD000630,CUST49357,2025-08-26,Cape Town,Groceries,2,1273.99,2547.98,Cash on Delivery,Shipped
+ORD000631,CUST58439,2025-08-29,Pretoria,Beauty,1,1500.85,1500.85,SnapScan,Shipped
+ORD000632,CUST33792,2025-08-28,Port Elizabeth,Sports & Outdoors,4,947.35,3789.4,Cash on Delivery,Delivered
+ORD000633,CUST19623,2025-08-23,Johannesburg,Groceries,2,1696.66,3393.32,Credit Card,Delivered
+ORD000634,CUST54568,2025-08-22,Durban,Groceries,3,1974.93,5924.79,EFT,Returned
+ORD000635,CUST21658,2025-08-31,Pretoria,Beauty,4,2405.89,9623.56,EFT,Delivered
+ORD000636,CUST57143,2025-08-13,Polokwane,Toys & Games,2,2494.29,4988.58,EFT,Cancelled
+ORD000637,CUST24823,2025-08-02,Durban,Beauty,5,1080.92,5404.6,Credit Card,Delivered
+ORD000638,CUST69522,2025-08-31,Bloemfontein,Toys & Games,3,1775.86,5327.58,Zapper,Delivered
+ORD000639,CUST73137,2025-08-23,Johannesburg,Fashion,4,955.77,3823.08,SnapScan,Processing
+ORD000640,CUST94159,2025-08-07,Pretoria,Sports & Outdoors,3,1927.16,5781.48,SnapScan,Shipped
+ORD000641,CUST31418,2025-08-27,Cape Town,Groceries,6,2194.06,13164.36,Cash on Delivery,Delivered
+ORD000642,CUST11966,2025-08-20,East London,Books,1,221.62,221.62,Credit Card,Processing
+ORD000643,CUST21243,2025-08-23,Pretoria,Electronics,2,613.42,1226.84,SnapScan,Cancelled
+ORD000644,CUST40980,2025-08-01,Johannesburg,Home & Garden,1,2339.78,2339.78,EFT,Delivered
+ORD000645,CUST53955,2025-08-03,Bloemfontein,Toys & Games,3,1072.59,3217.77,Zapper,Cancelled
+ORD000646,CUST53648,2025-08-02,Cape Town,Books,2,700.61,1401.22,Credit Card,Shipped
+ORD000647,CUST44465,2025-08-05,Bloemfontein,Toys & Games,5,1254.88,6274.4,EFT,Shipped
+ORD000648,CUST83449,2025-08-26,Johannesburg,Fashion,6,1085.9,6515.4,SnapScan,Shipped
+ORD000649,CUST40069,2025-08-10,Cape Town,Groceries,1,210.8,210.8,EFT,Delivered
+ORD000650,CUST69265,2025-08-26,Polokwane,Sports & Outdoors,5,278.63,1393.15,Zapper,Shipped
+ORD000651,CUST28115,2025-08-01,Pretoria,Sports & Outdoors,1,2107.85,2107.85,Zapper,Delivered
+ORD000652,CUST43886,2025-08-17,East London,Toys & Games,6,189.84,1139.04,EFT,Shipped
+ORD000653,CUST38964,2025-08-17,Port Elizabeth,Sports & Outdoors,6,1808.79,10852.74,Zapper,Shipped
+ORD000654,CUST34109,2025-08-07,Port Elizabeth,Books,2,435.49,870.98,EFT,Delivered
+ORD000655,CUST54418,2025-08-27,Port Elizabeth,Beauty,3,1331.12,3993.36,SnapScan,Delivered
+ORD000656,CUST89850,2025-08-11,Cape Town,Books,1,846.31,846.31,EFT,Delivered
+ORD000657,CUST92501,2025-08-29,Pretoria,Groceries,1,534.37,534.37,Credit Card,Processing
+ORD000658,CUST78327,2025-08-28,Bloemfontein,Groceries,5,811.37,4056.85,Credit Card,Delivered
+ORD000659,CUST19182,2025-08-20,East London,Beauty,4,213.43,853.72,Cash on Delivery,Delivered
+ORD000660,CUST51712,2025-08-28,Polokwane,Beauty,6,960.58,5763.48,Zapper,Processing
+ORD000661,CUST51245,2025-08-20,Johannesburg,Home & Garden,4,265.25,1061.0,SnapScan,Delivered
+ORD000662,CUST83078,2025-08-05,Cape Town,Groceries,6,1567.39,9404.34,SnapScan,Shipped
+ORD000663,CUST96576,2025-08-25,Bloemfontein,Beauty,5,259.96,1299.8,Zapper,Shipped
+ORD000664,CUST16714,2025-08-02,Port Elizabeth,Fashion,5,311.04,1555.2,Credit Card,Delivered
+ORD000665,CUST79711,2025-08-20,East London,Fashion,2,475.51,951.02,Zapper,Shipped
+ORD000666,CUST57504,2025-08-04,Pretoria,Groceries,5,336.59,1682.95,SnapScan,Returned
+ORD000667,CUST60687,2025-08-16,Pretoria,Fashion,5,2036.63,10183.15,Zapper,Delivered
+ORD000668,CUST36458,2025-08-24,Durban,Sports & Outdoors,4,312.14,1248.56,Cash on Delivery,Delivered
+ORD000669,CUST42495,2025-08-01,Port Elizabeth,Groceries,6,413.87,2483.22,Cash on Delivery,Delivered
+ORD000670,CUST32650,2025-08-24,Bloemfontein,Sports & Outdoors,6,1075.12,6450.72,Credit Card,Cancelled
+ORD000671,CUST85352,2025-08-12,Johannesburg,Books,5,146.42,732.1,Credit Card,Returned
+ORD000672,CUST52868,2025-08-08,Bloemfontein,Books,3,788.83,2366.49,Cash on Delivery,Delivered
+ORD000673,CUST59577,2025-08-10,Cape Town,Sports & Outdoors,1,2278.35,2278.35,Zapper,Processing
+ORD000674,CUST84314,2025-08-25,Pretoria,Electronics,6,469.98,2819.88,EFT,Processing
+ORD000675,CUST43189,2025-08-17,Bloemfontein,Beauty,4,2107.26,8429.04,EFT,Delivered
+ORD000676,CUST54093,2025-08-22,Johannesburg,Toys & Games,2,2127.29,4254.58,EFT,Cancelled
+ORD000677,CUST98727,2025-08-18,Johannesburg,Groceries,3,1202.03,3606.09,Zapper,Processing
+ORD000678,CUST38065,2025-08-24,Bloemfontein,Toys & Games,2,206.83,413.66,Credit Card,Delivered
+ORD000679,CUST13406,2025-08-29,Johannesburg,Sports & Outdoors,3,223.09,669.27,Credit Card,Delivered
+ORD000680,CUST16886,2025-08-07,Polokwane,Beauty,3,2015.87,6047.61,Zapper,Delivered
+ORD000681,CUST92876,2025-08-29,Polokwane,Toys & Games,3,1847.64,5542.92,SnapScan,Shipped
+ORD000682,CUST56172,2025-08-19,Cape Town,Home & Garden,4,1143.02,4572.08,Credit Card,Cancelled
+ORD000683,CUST97233,2025-08-08,Pretoria,Sports & Outdoors,3,1379.77,4139.31,Credit Card,Shipped
+ORD000684,CUST84497,2025-08-02,Polokwane,Beauty,1,1807.81,1807.81,Zapper,Returned
+ORD000685,CUST34092,2025-08-17,Port Elizabeth,Toys & Games,1,594.69,594.69,Cash on Delivery,Processing
+ORD000686,CUST38705,2025-08-12,East London,Fashion,4,1610.51,6442.04,Credit Card,Cancelled
+ORD000687,CUST36440,2025-08-11,Port Elizabeth,Toys & Games,5,1843.89,9219.45,EFT,Delivered
+ORD000688,CUST75576,2025-08-01,Durban,Beauty,5,2255.04,11275.2,EFT,Delivered
+ORD000689,CUST95100,2025-08-18,Cape Town,Toys & Games,1,2313.75,2313.75,EFT,Delivered
+ORD000690,CUST75850,2025-08-28,Pretoria,Groceries,2,1421.9,2843.8,EFT,Delivered
+ORD000691,CUST67444,2025-08-26,Johannesburg,Beauty,2,1525.16,3050.32,SnapScan,Shipped
+ORD000692,CUST40642,2025-08-14,Pretoria,Groceries,1,276.27,276.27,Credit Card,Processing
+ORD000693,CUST31683,2025-08-24,Pretoria,Books,2,1315.86,2631.72,EFT,Delivered
+ORD000694,CUST32922,2025-08-29,Pretoria,Home & Garden,6,1182.75,7096.5,Cash on Delivery,Shipped
+ORD000695,CUST45722,2025-08-27,East London,Electronics,4,2363.1,9452.4,Zapper,Cancelled
+ORD000696,CUST19127,2025-08-29,East London,Fashion,3,1176.92,3530.76,EFT,Returned
+ORD000697,CUST54046,2025-08-14,Pretoria,Sports & Outdoors,2,445.0,890.0,Zapper,Delivered
+ORD000698,CUST67144,2025-08-10,Port Elizabeth,Fashion,6,585.34,3512.04,Credit Card,Delivered
+ORD000699,CUST87297,2025-08-11,Cape Town,Books,2,1073.2,2146.4,Zapper,Processing
+ORD000700,CUST87601,2025-08-16,Polokwane,Books,4,1320.34,5281.36,Zapper,Shipped
